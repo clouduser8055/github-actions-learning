@@ -9,7 +9,7 @@ jobs:
   #   runs-on: ubuntu-latest
   #   steps:
   #     - name: "Configure AWS Credentials static"
-  #       uses: aws-actions/configure-aws-credentials@v6.3.0
+  #       uses: aws-actions/configure-aws-credentials@v6.3.2
   #       with:
   #         aws-region: ap-south-1
   #         aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
@@ -28,7 +28,7 @@ jobs:
           echo "Expected sub claim: repo:${{ github.repository }}:ref:${{ github.ref }}"
           
       - name: "Configure AWS Credentials - AWS GitHub Actions"
-        uses: aws-actions/configure-aws-credentials@v6.3.0
+        uses: aws-actions/configure-aws-credentials@v6.3.2
         with:
           role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
           aws-region: ap-south-1
